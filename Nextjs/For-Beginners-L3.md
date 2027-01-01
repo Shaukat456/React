@@ -1157,18 +1157,3 @@ Routes:
 | `@folder` | Parallel route slot |
 | `(.)folder` | Intercepting route |
 
-## 23. Official Documentation
-
-Continue learning from the official Next.js documentation:
-
-- [Next.js App Router](https://nextjs.org/docs/app)
-- [Defining Routes](https://nextjs.org/docs/app/getting-started/layouts-and-pages)
-- [Dynamic Routes](https://nextjs.org/docs/app/api-reference/file-conventions/dynamic-routes)
-- [Link Component](https://nextjs.org/docs/app/api-reference/components/link)
-- [Layouts](https://nextjs.org/docs/app/api-reference/file-conventions/layout)
-- [Loading UI](https://nextjs.org/docs/app/api-reference/file-conventions/loading)
-- [Route Handlers](https://nextjs.org/docs/app/getting-started/route-handlers)
-
-**Final Tip:** Don't just memorize routing conventions. Build a small blog application and implement each routing concept yourself. That's the best way to understand how Next.js routing works.
-
-Happy Coding!
