@@ -419,14 +419,3 @@ Try building these projects to improve your skills:
 - Product Listing Website
 - Basic Dashboard
 
-## Final Tips
-
-- Practice coding every day.
-- Read the official documentation.
-- Build small projects before large applications.
-- Understand Server and Client Components.
-- Learn React fundamentals alongside Next.js.
-
-**Official Documentation:** https://nextjs.org/docs
-
-Happy Coding!
