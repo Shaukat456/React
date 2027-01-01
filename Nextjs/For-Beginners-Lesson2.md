@@ -591,13 +591,3 @@ Choose based on:
 
 The best Next.js applications use the right rendering approach for each part of the application.
 
-## Further Learning
-
-Official Next.js Documentation:
-
-- [Server and Client Components](https://nextjs.org/docs/app/getting-started/server-and-client-components)
-- [Incremental Static Regeneration](https://nextjs.org/docs/app/guides/incremental-static-regeneration)
-- [Next.js Rendering](https://nextjs.org/docs/app)
-- [Streaming](https://nextjs.org/docs/app/guides/streaming)
-
-Happy Coding!
